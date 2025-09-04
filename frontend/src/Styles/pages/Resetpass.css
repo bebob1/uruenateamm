@@ -1,0 +1,334 @@
+/*=====================================
+            ResetPassword
+=====================================*/
+
+.reset-password-container {
+  min-height: 100vh;
+  background: var(--bg-cua);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+}
+
+.card_reset{
+  max-width: 450px;
+  width: 100%;
+  background: var(--bg-card);
+  border-radius: 16px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  padding: 32px;
+}
+
+/* Header Styles */
+.header-reset {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.header-icon-reset {
+  width: 64px;
+  height: 64px;
+  background: rgba(59, 130, 246, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  color: var(--color-primary);
+}
+
+.header-title-reset {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin: 0 0 8px 0;
+}
+
+.header-description-reset {
+  color: var(--texto2);
+  line-height: 1.5;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Form Styles */
+.form {
+  margin-bottom: 24px;
+}
+
+.form-group-reset {
+  margin-bottom: 24px;
+}
+
+.form-label-reset {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--texto3);
+  margin-bottom: 8px;
+}
+
+.input-container-reset {
+  position: relative;
+}
+
+.form-input-reset {
+  width: 100%;
+  padding: 12px 16px;
+  color: var(--texto2);
+  border: transparent;
+  border-bottom: 1px solid var(--color-primary);
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  padding-right: 44px;
+  background: transparent;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--texto3);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-input-reset.error {
+  border-color: var(--color-error);
+}
+
+.form-input-reset:disabled {
+  background-color: transparent;
+  cursor: not-allowed;
+}
+
+.input-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #9ca3af;
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+
+.input-toggle:hover {
+  color: #6b7280;
+}
+
+/* Password Strength Indicator */
+.password-strength {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.strength-bar {
+  flex: 1;
+  height: 4px;
+  background-color: var(--bg-extra);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.strength-fill {
+  height: 100%;
+  transition: width 0.3s ease, background-color 0.3s ease;
+  border-radius: 2px;
+}
+
+.strength-text {
+  font-size: 12px;
+  font-weight: 500;
+  min-width: 60px;
+  text-align: right;
+}
+
+/* Password Requirements */
+.password-requirements {
+  background: var(--bg-extra);
+  border: 1px solid var(--primary-gold-light);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.password-requirements h4 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--texto);
+}
+
+.password-requirements ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.password-requirements li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: var(--texto-dark);
+  transition: color 0.2s ease;
+}
+
+.password-requirements li:last-child {
+  margin-bottom: 0;
+}
+
+.password-requirements li svg {
+  width: 16px;
+  height: 16px;
+  opacity: 0.3;
+  transition: all 0.2s ease;
+}
+
+.password-requirements li.valid {
+  color: var(--color-success);
+}
+
+.password-requirements li.valid svg {
+  opacity: 1;
+}
+
+/* Error Messages */
+.error-message {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--color-error);
+  gap: 4px;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  gap: 8px;
+}
+
+
+.submit-btn {
+  width: 100%;
+}
+
+.submit-btn.loading {
+  cursor: not-allowed;
+}
+
+/* Spinner */
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid transparent;
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .reset-password-container {
+    padding: 12px;
+  }
+  
+  .card {
+    padding: 24px;
+    max-width: none;
+  }
+  
+  .header-title {
+    font-size: 20px;
+  }
+  
+  .form-input {
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+  
+  .password-requirements {
+    padding: 12px;
+  }
+  
+  .strength-text {
+    min-width: 50px;
+    font-size: 11px;
+  }
+}
+
+/* Focus visible for accessibility */
+.btn:focus-visible,
+.form-input:focus-visible,
+.back-link:focus-visible,
+.input-toggle:focus-visible {
+  outline: 2px solid var(--color-success);
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .card {
+    border: 1px solid #000;
+  }
+  
+  .form-input {
+    border-color: #000;
+  }
+  
+  .password-requirements {
+    border-color: #000;
+  }
+}
+
+/* Animation for password requirements */
+.password-requirements li {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.password-requirements li.valid {
+  transform: scale(1.02);
+}
+
+/* Hover effects */
+.input-toggle:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Loading state for submit button */
+.submit-btn:disabled .spinner {
+  margin-right: 8px;
+}
+
+/* Enhanced visual feedback */
+.form-input:valid:not(:placeholder-shown) {
+  border-color: #16a34a;
+}
+
+.form-input:invalid:not(:placeholder-shown):not(.error) {
+  border-color: #f59e0b;
+}

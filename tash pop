@@ -1,0 +1,36 @@
+[33m5bd298c[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mdafecudev[m[33m, [m[1;31morigin/dafecudev[m[33m)[m HEAD@{0}: pull origin dafecudev: Fast-forward
+[33m2f4af7f[m HEAD@{1}: reset: moving to HEAD
+[33m2f4af7f[m HEAD@{2}: pull origin dafecudev: Fast-forward
+[33m9f0fc94[m HEAD@{3}: commit: cambios css
+[33m18d2650[m HEAD@{4}: commit: reiniciar contraseña front
+[33m96a8982[m HEAD@{5}: commit: recuperar contraseña
+[33m59d7242[m HEAD@{6}: commit: arreglos visuales y ordenes por usuario
+[33madf151b[m HEAD@{7}: commit: cambios en colores
+[33mcad9267[m[33m ([m[1;31morigin/santiagodev[m[33m)[m HEAD@{8}: commit: ordenes y gestion
+[33m6c89765[m HEAD@{9}: pull origin santiagodev: Merge made by the 'ort' strategy.
+[33m9c3b8a8[m HEAD@{10}: reset: moving to HEAD
+[33m9c3b8a8[m HEAD@{11}: commit (merge): arreglos visaules
+[33m954a002[m HEAD@{12}: commit (merge): checkout y arreglos de front
+[33mcd3988f[m HEAD@{13}: commit: Cambios locales en App.jsx
+[33m7c4ab38[m HEAD@{14}: commit (merge): Conflicto resuelto en Profile.jsx
+[33md1c8de6[m[33m ([m[1;32mrespaldo-antes-del-revert[m[33m)[m HEAD@{15}: reset: moving to d1c8de6
+[33md1c8de6[m[33m ([m[1;32mrespaldo-antes-del-revert[m[33m)[m HEAD@{16}: checkout: moving from respaldo-antes-del-revert to dafecudev
+[33md1c8de6[m[33m ([m[1;32mrespaldo-antes-del-revert[m[33m)[m HEAD@{17}: reset: moving to HEAD
+[33md1c8de6[m[33m ([m[1;32mrespaldo-antes-del-revert[m[33m)[m HEAD@{18}: checkout: moving from dafecudev to respaldo-antes-del-revert
+[33md1c8de6[m[33m ([m[1;32mrespaldo-antes-del-revert[m[33m)[m HEAD@{19}: commit: reseñas e iconos
+[33mec13bad[m HEAD@{20}: pull origin santiagodev: Merge made by the 'ort' strategy.
+[33mc4c9b80[m HEAD@{21}: commit: cambios front
+[33m2e32a21[m HEAD@{22}: pull origin santiagodev: Fast-forward
+[33m4a84009[m HEAD@{23}: commit: arreglos front
+[33m9ad2819[m HEAD@{24}: commit: configuracion local
+[33m7273209[m HEAD@{25}: pull origin bebob: Fast-forward
+[33m4113975[m HEAD@{26}: commit: actualizado front
+[33m8346a1e[m HEAD@{27}: commit: perfil, registro y login front
+[33m14c9cf2[m HEAD@{28}: pull origin bebob: Merge made by the 'ort' strategy.
+[33m74e4ee4[m HEAD@{29}: reset: moving to HEAD
+[33m74e4ee4[m HEAD@{30}: commit: arreglo en css cart
+[33m3e93a48[m HEAD@{31}: commit: carrito y ccs modificados
+[33md8929b9[m HEAD@{32}: pull origin santiagodev: Fast-forward
+[33mea0c5ff[m HEAD@{33}: pull origin santiagodev: Fast-forward
+[33m7b8c2f7[m HEAD@{34}: checkout: moving from main to dafecudev
+[33m378fe3c[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m HEAD@{35}: clone: from https://github.com/bebob1/uruenateam.git

@@ -1,0 +1,7 @@
+// src/config.js
+require('dotenv').config();
+
+module.exports = {
+  BASE_URL: process.env.BASE_URL,
+  PORT: process.env.PORT || 3003,
+};

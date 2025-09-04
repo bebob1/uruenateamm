@@ -1,0 +1,311 @@
+/* ===== SECCIÓN DE RESEÑAS ===== */
+.reviews-section {
+  margin: var(--spacing-2xl) 0;
+  padding: var(--spacing-xl);
+  background: var(--fondo-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.reviews-title {
+  color: var(--texto2);
+  font-size: var(--font-2xl);
+  font-weight: 700;
+  margin-bottom: var(--spacing-xl);
+  text-align: center;
+}
+
+/* ===== MENSAJE PARA USUARIOS SIN SESIÓN ===== */
+.reviews-section > p {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: var(--font-md);
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-md);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ===== MENSAJE USUARIO YA RESEÑÓ ===== */
+.user-has-reviewed {
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  background: rgba(255, 193, 7, 0.1);
+  border: 1px solid rgba(255, 193, 7, 0.3);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.user-has-reviewed p {
+  color: #ffc107;
+  font-size: var(--font-md);
+  margin: 0;
+}
+
+/* ===== FORMULARIO DE NUEVA RESEÑA ===== */
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-2xl);
+  padding: var(--spacing-lg);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.form-row {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.form-row input {
+  flex: 1;
+  min-width: 200px;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  color: var(--texto2);
+  font-size: var(--font-sm);
+  transition: all 0.2s ease;
+}
+
+.form-row input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.form-row input:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* ===== RATING DE ESTRELLAS ===== */
+.star-rating {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.star-rating .star {
+  font-size: var(--font-xl);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+  line-height: 1;
+}
+
+.star-rating .star.filled {
+  color: var(--color-primary);
+  text-shadow: 0 0 8px rgba(var(--color-primary-rgb), 0.5);
+}
+
+.star-rating .star.empty {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.star-rating .star:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
+
+/* ===== TEXTAREA DEL FORMULARIO ===== */
+.review-form textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: var(--spacing-md);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  color: var(--texto2);
+  font-size: var(--font-sm);
+  font-family: inherit;
+  line-height: 1.5;
+  resize: vertical;
+  transition: all 0.2s ease;
+}
+
+.review-form textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.review-form textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* ===== LISTA DE RESEÑAS ===== */
+.reviews-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.review-item {
+  padding: var(--spacing-lg);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.review-item:hover {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.review-item:last-child {
+  border-bottom: none;
+}
+
+/* ===== HEADER DE RESEÑA ===== */
+.review-header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-sm);
+  flex-wrap: wrap;
+}
+
+.reviewer-info {
+  flex: 1;
+  min-width: 150px;
+}
+
+.reviewer-info strong {
+  display: block;
+  color: var(--texto2);
+  font-size: var(--font-md);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.review-stars {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+}
+
+.review-stars .star {
+  font-size: var(--font-sm);
+  line-height: 1;
+}
+
+.review-stars .star-filled {
+  color: var(--color-primary);
+}
+
+.review-stars .star-empty {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* ===== BADGE VERIFICADO ===== */
+.verified-badge {
+  background: var(--color-dispo);
+  color: var(--texto2);
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  align-self: flex-start;
+}
+
+/* ===== TEXTO DE RESEÑA ===== */
+.review-text {
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  font-size: var(--font-sm);
+  margin: var(--spacing-sm) 0;
+  word-wrap: break-word;
+}
+
+/* ===== BOTÓN ELIMINAR RESEÑA ===== */
+.btn-delete {
+  margin-top: var(--spacing-sm);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background: transparent;
+  color: #ef4444;
+  border: 1px solid #ef4444;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-xs);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-delete:hover {
+  background: #ef4444;
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+/* ===== MENSAJE SIN RESEÑAS ===== */
+.reviews-section > p:last-child {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+  font-style: italic;
+  font-size: var(--font-md);
+  margin: var(--spacing-xl) 0;
+  padding: var(--spacing-xl);
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: var(--radius-lg);
+  border: 2px dashed rgba(255, 255, 255, 0.1);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .reviews-section {
+    padding: var(--spacing-md);
+    margin: var(--spacing-lg) 0;
+  }
+  
+  .form-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .form-row input {
+    min-width: unset;
+  }
+  
+  .star-rating {
+    justify-content: center;
+    margin: var(--spacing-sm) 0;
+  }
+  
+  .review-header {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+  
+  .verified-badge {
+    align-self: flex-start;
+  }
+  
+  .review-text {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .reviews-title {
+    font-size: var(--font-xl);
+  }
+  
+  .star-rating .star {
+    font-size: var(--font-lg);
+  }
+  
+  .review-form textarea {
+    min-height: 80px;
+  }
+}

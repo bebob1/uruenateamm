@@ -1,0 +1,258 @@
+/*===============================================
+              Recuperar contraseña
+================================================*/
+
+.password-recovery-container {
+  min-height: 100vh;
+  background: var(--bg-cua);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+}
+.card_recu {
+  max-width: 450px;
+  width: 100%;
+  background: var(--bg-card);
+  border-radius: 16px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  padding: 32px;
+}
+
+/* Header Styles */
+.header-recu {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.header-icon {
+  width: 64px;
+  height: 64px;
+  background: rgba(59, 130, 246, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  color: var(--color-primary);
+}
+
+.header-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin: 0 0 8px 0;
+}
+
+.header-description {
+  color: var(--texto2);
+  line-height: 1.5;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Form Styles */
+.form {
+  margin-bottom: 24px;
+}
+
+.form-group-recu {
+  margin-bottom: 24px;
+}
+
+.form-label-recu {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.input-container-recu {
+  position: relative;
+}
+
+.form-input-recu {
+  width: 100%;
+  color: var(--texto3);
+  padding: 12px 16px 12px 16px;
+  border: transparent;
+  background: transparent;
+  border-bottom: 1px solid var(--color-primary);
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  padding-right: 44px;
+}
+
+.form-input-recu:focus {
+  outline: none;
+  color: var(--texto2);
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-input-recu.error {
+  border-color: var(--color-error);
+}
+
+.form-input-recu:disabled {
+  background-color: transparent;
+  cursor: not-allowed;
+}
+
+.input-icon-recu {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--border-light);
+  pointer-events: none;
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--color-error);
+  gap: 4px;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  gap: 8px;
+}
+
+.submit-btn {
+  width: 100%;
+}
+
+.submit-btn.loading {
+  cursor: not-allowed;
+}
+
+
+/* Back to Login */
+.back-to-login {
+  text-align: center;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  color: var(--texto2);
+  font-weight: 500;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  background: none;
+  gap: 4px;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--texto-muted);
+}
+
+/* Success State */
+.success-content {
+  text-align: center;
+}
+
+.success-icon {
+  width: 64px;
+  height: 64px;
+  background: rgba(178, 241, 201, 0.137);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  color: #16a34a;
+}
+
+.success-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin: 0 0 16px 0;
+}
+
+.success-description {
+  color: var(--texto2);
+  line-height: 1.6;
+  margin: 0 0 24px 0;
+  font-size: 14px;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Additional Info */
+.additional-info {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.additional-info p {
+  font-size: 14px;
+  color: var(--texto2);
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .password-recovery-container {
+    padding: 12px;
+  }
+  
+  .card {
+    padding: 24px;
+  }
+  
+  .header-title {
+    font-size: 20px;
+  }
+  
+  .form-input {
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+}
+
+/* Focus visible for accessibility */
+.btn:focus-visible,
+.form-input:focus-visible,
+.back-link:focus-visible {
+  outline: 2px solid var(--texto3);
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .card {
+    border: 1px solid #000;
+  }
+  
+  .form-input {
+    border-color: #000;
+  }
+}

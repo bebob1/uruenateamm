@@ -1,0 +1,8 @@
+# Fuerza line endings LF en todos los sistemas
+* text=auto eol=lf
+
+# Asegura que ciertos archivos binarios no se toquen
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary

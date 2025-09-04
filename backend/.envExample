@@ -1,0 +1,26 @@
+# Database
+DB_HOST=ip
+DB_USER=tu_usuario_mysql
+DB_PASSWORD=tu_password_mysql
+DB_NAME=nombre_DB
+DB_PORT=****
+
+# Server
+PORT=****
+export NODE_ENV=Enviroment
+FORCE_HTTPS=false
+
+# Frontend
+FRONTEND_BUILD_PATH=../../ruta_front/build
+
+# Security
+RATE_LIMIT_WINDOW=##
+RATE_LIMIT_MAX=##
+
+# Bold Payment Gateway
+BOLD_API_KEY=tu_llave_publica_aqui
+BOLD_SECRET_KEY=tu_llave_secreta_aqui
+
+
+
+

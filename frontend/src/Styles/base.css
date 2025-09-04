@@ -1,0 +1,127 @@
+/* ============================================oduct-quantity
+   VARIABLES CSS - CONFIGURACIÓN GLOBAL
+   ============================================ */
+
+:root {
+  /* Colores principales */
+  --color-primary: #ffa500;
+  --color-secondary: linear-gradient(to right, #eab308, #d97706);
+  --color-tertiary: #fbbf24;
+  
+  /* Colores de texto */
+  --texto: #000;
+  --texto2: #fff;
+  --texto3: #f8cb7d;
+  --texto-muted: #9ca3af;
+  --texto-light: #d1d5db;
+  --texto-dark: #374151;
+  
+  /* Colores de fondo */
+  --fondo: #000000;
+  --fondo2: linear-gradient(to bottom right, #000, #111827, #000);
+  --fondo3: #111827;
+  --fondo-card: #1f2937;
+  --fondo-detalle: rgba(255, 255, 255, 0.062);
+  --fondo-input: #374151;
+  --fondo-hover: #374151;
+  
+  /* Colores de estado */
+  --color-success: #22c55e;
+  --color-success2: #00ff5e;
+  --color-error: #ef4444;
+  --color-warning: #f59e0b;
+  --color-info: #3b82f6;
+  --color-agotado: #e9321a;
+  --color-dispo: #00ff88;
+  
+  /* Colores de iconos */
+  --iconcolor: #000000;
+  
+  /* Bordes */
+  --border-light: #e5e7eb;
+  --border-medium: #d1d5db;
+  --border-dark: #374151;
+  --border-focus: #fbbf24;
+  
+  /* Sombras */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  --shadow-gold: 0 10px 25px rgba(234, 179, 8, 0.3);
+  
+  /* Espaciado */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+  --spacing-4xl: 5rem;
+  
+  /* Tipografía */
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-base: 1rem;
+  --font-lg: 1.125rem;
+  --font-xl: 1.25rem;
+  --font-2xl: 1.5rem;
+  --font-3xl: 2rem;
+  --font-4xl: 2.5rem;
+  --font-5xl: 3rem;
+  
+  /* Radiuses */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+  
+  /* Transiciones */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  --primary-gold: #F59E0B;
+  --primary-gold-light: #FCD34D;
+  --primary-gold-dark: #D97706;
+  --primary-gold-alpha: rgba(245, 158, 11, 0.1);
+  
+  --secondary-orange: #FF6B35;
+  --secondary-orange-light: #FF8A65;
+  --secondary-orange-dark: #E55100;
+  --secondary-orange-alpha: rgba(255, 107, 53, 0.1);
+  
+  --bg-primary: #0F1419;
+  --bg-secondary: #1A1E23;
+  --bg-tertiary: #252A31;
+  --bg-cua: #2c3642;
+  --bg-card: #1E2328;
+  --bg-input: #2A2F36;
+  --bg-extra: #FFFFFF;
+  
+  --text-secondary: #E5E7EB;
+  --text-muted: #9CA3AF;
+  --text-light: #6B7280;
+  
+  --border-primary: #374151;
+  --border-secondary: #4B5563;
+  --border-accent: #F59E0B;
+  
+  --shadow-primary: 0 10px 25px rgba(0, 0, 0, 0.3);
+  --shadow-secondary: 0 4px 15px rgba(0, 0, 0, 0.2);
+  --shadow-gold: 0 0 20px rgba(245, 158, 11, 0.3);
+  
+  --gradient-primary: linear-gradient(135deg, #F59E0B 0%, #FF6B35 100%);
+  --gradient-secondary: linear-gradient(135deg, #1A1E23 0%, #252A31 100%);
+  --gradient-tertiary: linear-gradient(135deg, #FF6B35 0%, #F59E0B 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
